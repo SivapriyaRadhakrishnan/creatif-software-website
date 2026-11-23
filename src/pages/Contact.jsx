@@ -1,4 +1,5 @@
-import { Mail, Phone, MapPin, Clock3, ArrowUpRight } from 'lucide-react'
+import { Mail, Phone, ArrowUpRight, CircleQuestionMark } from 'lucide-react'
+import { CONTACT_ICONS as C } from '../config/icons'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
 import SectionHeading from '../components/SectionHeading'
@@ -10,9 +11,9 @@ import { SITE } from '../config/site'
 import { contactFaqs } from '../data/faqs'
 
 const channels = [
-  { icon: Mail, label: 'Email us', value: SITE.email, href: `mailto:${SITE.email}` },
-  { icon: Phone, label: 'Call us', value: SITE.phoneDisplay, href: SITE.phoneHref },
-  { icon: MapPin, label: 'Visit us', value: SITE.address.join(', ') },
+  { icon: C.email, label: 'Email us', value: SITE.email, href: `mailto:${SITE.email}` },
+  { icon: C.phone, label: 'Call us', value: SITE.phoneDisplay, href: SITE.phoneHref },
+  { icon: C.location, label: 'Visit us', value: SITE.address.join(', ') },
 ]
 
 function HeroChannels() {
@@ -101,7 +102,7 @@ export default function Contact() {
               })}
             </ul>
             <div className="contact-info__note" data-anim="fade-up">
-              <Clock3 aria-hidden="true" />
+              <C.hours aria-hidden="true" />
               <p>Share a few details about your business and we’ll get back to you to discuss the next steps.</p>
             </div>
           </aside>
@@ -127,8 +128,11 @@ export default function Contact() {
         <div className="container faq-layout">
           <div className="faq-layout__side">
             <SectionHeading eyebrow="FAQ" title="Frequently Asked *Questions*" />
-            <p className="lead" data-anim="fade-up">
-              Quick answers about working with Creatif. Still curious? Just ask.
+            <p className="lead faq-layout__lead" data-anim="fade-up">
+              <span className="icon-badge icon-badge--accent" aria-hidden="true">
+                <CircleQuestionMark />
+              </span>
+              <span>Quick answers about working with Creatif. Still curious? Just ask.</span>
             </p>
             <div data-anim="fade-up">
               <Button href={`mailto:${SITE.email}`} variant="dark">

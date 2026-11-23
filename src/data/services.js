@@ -1,8 +1,9 @@
-import { Users, Boxes, Dumbbell, Wallet, Bot } from 'lucide-react'
+import { SERVICE_ICONS } from '../config/icons'
 
 /**
  * The five Creatif products. `cardDescription` is the homepage card copy as
- * supplied in the brief.
+ * supplied in the brief. `previewNote` is the status line in the Services
+ * dropdown preview (descriptive, not a statistic).
  */
 export const services = [
   {
@@ -12,7 +13,8 @@ export const services = [
     cardTitle: 'CRM Solutions',
     navLabel: 'CRM Software',
     navHint: 'Leads, customers & follow-ups',
-    icon: Users,
+    icon: SERVICE_ICONS['crm'],
+    previewNote: 'Lead pipeline in view',
     visual: 'crm',
     cardDescription:
       'Build stronger relationships, track leads and manage customers with smart CRM solutions.',
@@ -24,7 +26,8 @@ export const services = [
     cardTitle: 'ERP Software',
     navLabel: 'ERP Software',
     navHint: 'Sales, billing, inventory & staff',
-    icon: Boxes,
+    icon: SERVICE_ICONS['erp'],
+    previewNote: 'Every module connected',
     visual: 'erp',
     cardDescription:
       'Connect and automate your core business operations with powerful ERP software.',
@@ -36,7 +39,8 @@ export const services = [
     cardTitle: 'FlexFlow AI',
     navLabel: 'FlexFlow AI',
     navHint: 'AI-powered fitness management',
-    icon: Dumbbell,
+    icon: SERVICE_ICONS['flexflow-ai'],
+    previewNote: 'Members & attendance tracked',
     visual: 'flexflow',
     // NOTE: supplied card copy describes invoicing, while the FlexFlow page
     // describes fitness management. Review before launch.
@@ -50,7 +54,8 @@ export const services = [
     cardTitle: 'Kinetix Payroll System',
     navLabel: 'Kinetix Payroll',
     navHint: 'Salaries, attendance & HR',
-    icon: Wallet,
+    icon: SERVICE_ICONS['kinetix-payroll'],
+    previewNote: 'Payslips generated automatically',
     visual: 'payroll',
     cardDescription:
       'Manage employees, attendance and payroll efficiently with streamlined HR software.',
@@ -62,7 +67,8 @@ export const services = [
     cardTitle: 'AI Chatbot',
     navLabel: 'AI Chatbot',
     navHint: 'Automated customer conversations',
-    icon: Bot,
+    icon: SERVICE_ICONS['ai-chatbot'],
+    previewNote: 'Answering customers 24/7',
     visual: 'chatbot',
     // NOTE: supplied card copy describes a point-of-sale system, while the
     // AI Chatbot page describes conversational AI. Review before launch.

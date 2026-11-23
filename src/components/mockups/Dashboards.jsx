@@ -1,16 +1,16 @@
 import {
-  BarChart3,
+  ChartColumn,
   Bell,
   Bot,
   Boxes,
   CalendarCheck,
   Check,
-  CheckCircle2,
+  CircleCheck,
   Clock,
   CreditCard,
   Dumbbell,
   FileText,
-  Fingerprint,
+  FingerprintPattern,
   LayoutDashboard,
   Mail,
   MessageSquare,
@@ -115,7 +115,7 @@ function Bars({ values, className = '' }) {
 export function HeroDashboard() {
   return (
     <WindowChrome title="app.creatif.suite / overview" className="app--hero">
-      <Sidebar items={[LayoutDashboard, Users, Boxes, Wallet, Bot, BarChart3]} />
+      <Sidebar items={[LayoutDashboard, Users, Boxes, Wallet, Bot, ChartColumn]} />
       <div className="app__main">
         <div className="app__top">
           <div>
@@ -197,7 +197,7 @@ export function CRMDashboard() {
   ]
   return (
     <WindowChrome title="crm.creatif / pipeline" className="app--crm">
-      <Sidebar items={[LayoutDashboard, Users, CalendarCheck, Mail, BarChart3]} active={1} />
+      <Sidebar items={[LayoutDashboard, Users, CalendarCheck, Mail, ChartColumn]} active={1} />
       <div className="app__main">
         <div className="app__top">
           <strong className="app__title">Sales pipeline</strong>
@@ -435,7 +435,7 @@ export function FlexFlowPhone() {
           </span>
         </div>
         <div className="phone__ok">
-          <CheckCircle2 />
+          <CircleCheck />
           <strong>Checked in</strong>
           <small>06:42 AM</small>
         </div>
@@ -456,7 +456,7 @@ export function PayrollDashboard() {
   ]
   return (
     <WindowChrome title="kinetix.payroll / run" className="app--pay">
-      <Sidebar items={[LayoutDashboard, Users, Fingerprint, Wallet, FileText]} active={3} />
+      <Sidebar items={[LayoutDashboard, Users, FingerprintPattern, Wallet, FileText]} active={3} />
       <div className="app__main">
         <div className="app__top">
           <div>

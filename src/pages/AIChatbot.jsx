@@ -1,9 +1,9 @@
 import {
   Zap,
-  Clock4,
-  Headphones,
-  Globe2,
-  MessageCircleQuestion,
+  Clock,
+  Headset,
+  Globe,
+  MessageCircleQuestionMark,
   BrainCircuit,
   MessageSquareText,
   UserRound,
@@ -19,19 +19,19 @@ import { useScrollAnimations, gsap } from '../animations/scrollAnimations'
 
 const heroMessages = [
   { from: 'user', text: 'Hi! Is my order out for delivery?' },
-  { from: 'bot', text: 'Hi there! 👋 Yes, order #2048 is on its way and should reach you today.' },
+  { from: 'bot', text: 'Hi there! Yes, order #2048 is on its way and should reach you today.' },
   { from: 'user', text: 'Great! Can I change the delivery time?' },
 ]
 
 const features = [
   { icon: Zap, title: 'Instant Answers', text: 'Respond to common customer questions in seconds, not hours.' },
-  { icon: Clock4, title: 'Anytime Availability', text: 'Support customers around the clock, even outside business hours.' },
-  { icon: Headphones, title: 'Customer Support', text: 'Resolve routine queries automatically and free up your team.' },
-  { icon: Globe2, title: 'Anywhere Access', text: 'Stay connected with customers wherever they reach you.' },
+  { icon: Clock, title: 'Anytime Availability', text: 'Support customers around the clock, even outside business hours.' },
+  { icon: Headset, title: 'Customer Support', text: 'Resolve routine queries automatically and free up your team.' },
+  { icon: Globe, title: 'Anywhere Access', text: 'Stay connected with customers wherever they reach you.' },
 ]
 
 const flow = [
-  { icon: MessageCircleQuestion, title: 'Customer asks', text: 'A question arrives, any time of day.' },
+  { icon: MessageCircleQuestionMark, title: 'Customer asks', text: 'A question arrives, any time of day.' },
   { icon: BrainCircuit, title: 'AI understands', text: 'The chatbot interprets what the customer needs.' },
   { icon: MessageSquareText, title: 'Instant reply', text: 'A helpful, accurate answer is sent right away.' },
   { icon: UserRound, title: 'Team hand-off', text: 'Complex requests are passed to your team.' },

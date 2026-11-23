@@ -2,7 +2,7 @@ import {
   ShoppingCart,
   Receipt,
   Package,
-  Users,
+  UsersRound,
   UserCog,
   Boxes,
   Eye,
@@ -21,7 +21,7 @@ const modules = [
   { icon: ShoppingCart, title: 'Sales', text: 'Orders, quotations and sales performance.' },
   { icon: Receipt, title: 'Billing', text: 'Fast, accurate invoices and payment tracking.' },
   { icon: Package, title: 'Inventory', text: 'Real-time stock levels and movements.' },
-  { icon: Users, title: 'Customers', text: 'Customer records connected to every sale.' },
+  { icon: UsersRound, title: 'Customers', text: 'Customer records connected to every sale.' },
   { icon: UserCog, title: 'Staff', text: 'Team roles, access and daily activity.' },
 ]
 

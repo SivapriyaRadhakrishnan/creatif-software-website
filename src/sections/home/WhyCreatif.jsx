@@ -1,4 +1,4 @@
-import { Network, Settings2, Cpu, BarChart3 } from 'lucide-react'
+import { Network, Puzzle, BrainCircuit, ChartNoAxesCombined } from 'lucide-react'
 import SectionHeading from '../../components/SectionHeading'
 import { services } from '../../data/services'
 import { useScrollAnimations, gsap, ScrollTrigger } from '../../animations/scrollAnimations'
@@ -10,17 +10,17 @@ const benefits = [
     text: 'Customers, sales, billing, employees and payroll live in one place, so information flows between teams instead of getting lost between tools.',
   },
   {
-    icon: Settings2,
+    icon: Puzzle,
     title: 'Built around how you work',
     text: 'Practical software with a simple user experience that fits your everyday processes, not the other way around.',
   },
   {
-    icon: Cpu,
+    icon: BrainCircuit,
     title: 'AI-powered automation',
     text: 'Let routine, repetitive tasks run themselves so your team can focus on customers and growth.',
   },
   {
-    icon: BarChart3,
+    icon: ChartNoAxesCombined,
     title: 'Clear business insights',
     text: 'See how your business is performing at a glance and make confident decisions backed by your own data.',
   },

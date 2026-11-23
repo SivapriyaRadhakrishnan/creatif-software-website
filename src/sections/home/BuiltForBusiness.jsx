@@ -1,4 +1,4 @@
-import { CheckCircle2, Receipt, TrendingUp, Users } from 'lucide-react'
+import { CircleCheck, Receipt, TrendingUp, UsersRound } from 'lucide-react'
 import SplitText from '../../components/SplitText'
 import Button from '../../components/Button'
 import { useScrollAnimations, gsap } from '../../animations/scrollAnimations'
@@ -88,7 +88,7 @@ export default function BuiltForBusiness() {
           </div>
           <div className="built__ui built__ui--2" aria-hidden="true">
             <span className="float-card__icon float-card__icon--green">
-              <CheckCircle2 />
+              <CircleCheck />
             </span>
             <span>
               <small>Invoices</small>
@@ -98,7 +98,7 @@ export default function BuiltForBusiness() {
           </div>
           <div className="built__ui built__ui--3" aria-hidden="true">
             <span className="float-card__icon float-card__icon--dark">
-              <Users />
+              <UsersRound />
             </span>
             <span>
               <small>Team</small>

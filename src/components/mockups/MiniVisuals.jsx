@@ -1,4 +1,4 @@
-import { Bot, Check, Fingerprint, IndianRupee, Package, Receipt, ShoppingCart, UserRound, Users } from 'lucide-react'
+import { Bot, Check, FingerprintPattern, IndianRupee, Package, Receipt, ShoppingCart, UserRound, Users } from 'lucide-react'
 
 /* Small product illustrations used on the homepage solution cards. */
 
@@ -109,7 +109,7 @@ function PayrollMini() {
         </span>
       </div>
       <span className="mv-chip">
-        <Fingerprint aria-hidden="true" /> Biometric sync
+        <FingerprintPattern aria-hidden="true" /> Biometric sync
       </span>
     </div>
   )

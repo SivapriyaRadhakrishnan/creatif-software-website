@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
-import { ArrowLeft, ArrowRight, Quote, Star, ShieldCheck } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Quote, Star, Hourglass } from 'lucide-react'
 
 /**
  * Testimonial carousel.
@@ -76,7 +76,7 @@ export default function Testimonials({ items = PLACEHOLDERS }) {
               </div>
             ) : (
               <span className="testi__pending">
-                <ShieldCheck aria-hidden="true" /> Placeholder · awaiting verified review
+                <Hourglass aria-hidden="true" /> Placeholder · awaiting verified review
               </span>
             )}
             <blockquote className={`testi__quote ${item.verified ? '' : 'is-placeholder'}`}>

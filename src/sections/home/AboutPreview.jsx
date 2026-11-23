@@ -1,24 +1,16 @@
-import {
-  Workflow,
-  PenTool,
-  Lightbulb,
-  Zap,
-  GitBranch,
-  LineChart,
-  ListChecks,
-  Sparkles,
-} from 'lucide-react'
+import { Sparkles, Zap } from 'lucide-react'
+import { FEATURE_ICONS as F } from '../../config/icons'
 import SectionHeading from '../../components/SectionHeading'
 import Button from '../../components/Button'
 
 const highlights = [
-  { icon: Workflow, label: 'Smart Automation' },
-  { icon: PenTool, label: 'AI Content Assistant' },
-  { icon: Lightbulb, label: 'Intelligent Insights' },
-  { icon: Zap, label: 'Faster Decisions' },
-  { icon: GitBranch, label: 'Workflow Automation' },
-  { icon: LineChart, label: 'AI-Powered Analytics' },
-  { icon: ListChecks, label: 'Task Management' },
+  { icon: F.automation, label: 'Smart Automation' },
+  { icon: F.aiAssistant, label: 'AI Content Assistant' },
+  { icon: F.insights, label: 'Intelligent Insights' },
+  { icon: F.speed, label: 'Faster Decisions' },
+  { icon: F.workflow, label: 'Workflow Automation' },
+  { icon: F.analytics, label: 'AI-Powered Analytics' },
+  { icon: F.tasks, label: 'Task Management' },
 ]
 
 export default function AboutPreview() {

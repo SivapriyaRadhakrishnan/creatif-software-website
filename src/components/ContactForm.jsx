@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { AlertCircle, CheckCircle2, Send, Info } from 'lucide-react'
+import { CircleExclamationPoint, CircleCheck, Send, Info } from 'lucide-react'
 import { submitContactForm, validateContact, ContactNotConfiguredError } from '../services/contact'
 import { SITE } from '../config/site'
 
@@ -122,12 +122,12 @@ export default function ContactForm() {
       <div aria-live="polite" role="status">
         <AnimatePresence mode="wait">
           {status === 'success' && (
-            <Alert key="ok" tone="success" icon={CheckCircle2}>
+            <Alert key="ok" tone="success" icon={CircleCheck}>
               <strong>Thank you! Your message has been sent.</strong> Our team will get back to you soon.
             </Alert>
           )}
           {status === 'error' && (
-            <Alert key="err" tone="error" icon={AlertCircle}>
+            <Alert key="err" tone="error" icon={CircleExclamationPoint}>
               <strong>We couldn’t send your message.</strong> Please try again in a moment, or email us at{' '}
               <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
             </Alert>
@@ -156,7 +156,7 @@ function FieldError({ id, message }) {
           exit={{ opacity: 0, y: -4 }}
           transition={{ duration: 0.2 }}
         >
-          <AlertCircle aria-hidden="true" />
+          <CircleExclamationPoint aria-hidden="true" />
           {message}
         </motion.p>
       )}

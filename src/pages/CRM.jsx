@@ -1,16 +1,16 @@
 import {
-  Contact,
+  ContactRound,
   Target,
   BellRing,
   ListTodo,
-  KanbanSquare,
-  BarChart3,
-  UserPlus,
+  SquareKanban,
+  ChartNoAxesCombined,
+  UserRoundPlus,
   PhoneCall,
   CalendarClock,
   Handshake,
   HeartHandshake,
-  Users,
+  UsersRound,
 } from 'lucide-react'
 import Page from '../components/Page'
 import CTASection from '../components/CTASection'
@@ -20,7 +20,7 @@ import { ServiceHero, StatementIntro, FeatureCards, CheckList } from '../section
 import { useScrollAnimations, gsap } from '../animations/scrollAnimations'
 
 const journey = [
-  { icon: UserPlus, title: 'Capture', text: 'Every enquiry becomes a lead with full contact details.' },
+  { icon: UserRoundPlus, title: 'Capture', text: 'Every enquiry becomes a lead with full contact details.' },
   { icon: PhoneCall, title: 'Connect', text: 'Log calls, emails and meetings in one timeline.' },
   { icon: CalendarClock, title: 'Follow up', text: 'Timely reminders so no opportunity slips through.' },
   { icon: Handshake, title: 'Close', text: 'Track work progress and move deals to completion.' },
@@ -28,12 +28,12 @@ const journey = [
 ]
 
 const features = [
-  { icon: Contact, title: 'Customer Details', text: 'Keep every customer’s information, history and notes organised in one place.' },
+  { icon: ContactRound, title: 'Customer Details', text: 'Keep every customer’s information, history and notes organised in one place.' },
   { icon: Target, title: 'Lead Tracking', text: 'Capture leads from every channel and see exactly where each one stands.' },
   { icon: BellRing, title: 'Follow-up Reminders', text: 'Organise follow-ups with reminders so your team always responds on time.' },
   { icon: ListTodo, title: 'Work Progress Tracking', text: 'Track tasks and work progress for every customer and project.' },
-  { icon: KanbanSquare, title: 'Visual Sales Pipeline', text: 'Move deals through clear stages and focus on what needs attention.' },
-  { icon: BarChart3, title: 'Reports & Insights', text: 'Understand your sales performance and customer trends at a glance.' },
+  { icon: SquareKanban, title: 'Visual Sales Pipeline', text: 'Move deals through clear stages and focus on what needs attention.' },
+  { icon: ChartNoAxesCombined, title: 'Reports & Insights', text: 'Understand your sales performance and customer trends at a glance.' },
 ]
 
 function CustomerJourney() {
@@ -110,7 +110,7 @@ export default function CRM() {
         cta="Explore CRM Solutions"
         layout="split"
         chips={[
-          { icon: Users, label: 'Customers' },
+          { icon: UsersRound, label: 'Customers' },
           { icon: Target, label: 'Leads' },
           { icon: BellRing, label: 'Follow-ups' },
         ]}

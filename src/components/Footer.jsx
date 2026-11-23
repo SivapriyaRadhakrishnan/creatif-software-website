@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
-import { Mail, Phone, MapPin, ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
+import { CONTACT_ICONS as C } from '../config/icons'
 import Logo from './Logo'
 import SocialIcons from './SocialIcons'
 import { SITE } from '../config/site'
@@ -55,7 +56,7 @@ export default function Footer() {
           <div className="footer__col footer__col--contact">
             <h2 className="footer__title">Address</h2>
             <p className="footer__line">
-              <MapPin aria-hidden="true" />
+              <C.location aria-hidden="true" />
               <span>
                 {SITE.address.map((l) => (
                   <span key={l} className="footer__addr">{l}</span>
@@ -64,11 +65,11 @@ export default function Footer() {
             </p>
             <h2 className="footer__title footer__title--spaced">Contact Us</h2>
             <a className="footer__line footer__line--link" href={`mailto:${SITE.email}`}>
-              <Mail aria-hidden="true" />
+              <C.email aria-hidden="true" />
               <span>{SITE.email}</span>
             </a>
             <a className="footer__line footer__line--link" href={SITE.phoneHref}>
-              <Phone aria-hidden="true" />
+              <C.phone aria-hidden="true" />
               <span>{SITE.phoneDisplay}</span>
             </a>
           </div>

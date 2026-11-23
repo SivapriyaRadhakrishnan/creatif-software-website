@@ -1,16 +1,16 @@
 import {
   Calculator,
-  Users,
+  UsersRound,
   Clock,
   SlidersHorizontal,
-  Fingerprint,
+  FingerprintPattern,
   CalendarDays,
-  FileBarChart,
+  FileChartColumn,
   CalendarCheck,
-  PlusCircle,
-  MinusCircle,
-  FileCheck2,
-  Wallet,
+  CirclePlus,
+  CircleMinus,
+  FileCheckCorner,
+  WalletCards,
 } from 'lucide-react'
 import Page from '../components/Page'
 import CTASection from '../components/CTASection'
@@ -22,19 +22,19 @@ import { useScrollAnimations, gsap } from '../animations/scrollAnimations'
 
 const features = [
   { icon: Calculator, title: 'Automated Salary Processing' },
-  { icon: Users, title: 'Employee Management' },
+  { icon: UsersRound, title: 'Employee Management' },
   { icon: Clock, title: 'Attendance & Timesheet Tracking' },
   { icon: SlidersHorizontal, title: 'Allowances & Deductions' },
-  { icon: Fingerprint, title: 'Biometric Integration' },
+  { icon: FingerprintPattern, title: 'Biometric Integration' },
   { icon: CalendarDays, title: 'Holiday Management' },
-  { icon: FileBarChart, title: 'Accurate Payroll Reports' },
+  { icon: FileChartColumn, title: 'Accurate Payroll Reports' },
 ]
 
 const steps = [
   { icon: CalendarCheck, title: 'Attendance', text: 'Attendance and timesheets flow in automatically.' },
-  { icon: PlusCircle, title: 'Allowances', text: 'Allowances are applied for each employee.' },
-  { icon: MinusCircle, title: 'Deductions', text: 'Deductions are calculated without manual work.' },
-  { icon: FileCheck2, title: 'Payslips', text: 'Accurate salaries and payslips, ready to go.' },
+  { icon: CirclePlus, title: 'Allowances', text: 'Allowances are applied for each employee.' },
+  { icon: CircleMinus, title: 'Deductions', text: 'Deductions are calculated without manual work.' },
+  { icon: FileCheckCorner, title: 'Payslips', text: 'Accurate salaries and payslips, ready to go.' },
 ]
 
 function FeatureRail() {
@@ -120,7 +120,7 @@ function ProcessHighlight() {
         <div className="process__card" data-anim="scale-in">
           <div className="process__card-head">
             <span className="icon-badge icon-badge--red">
-              <Wallet aria-hidden="true" />
+              <WalletCards aria-hidden="true" />
             </span>
             <div>
               <h3 className="h3">Effortless Payroll Processing</h3>

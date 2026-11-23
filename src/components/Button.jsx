@@ -4,6 +4,7 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react'
 /**
  * Brand button. Internal routes use `to`, external/mailto use `href`,
  * hash links on the same page use `href="#id"`.
+ * `arrow`: true (right arrow), 'up' (up-right arrow, for primary calls to action) or false.
  */
 export default function Button({
   to,
@@ -19,7 +20,7 @@ export default function Button({
   const content = (
     <>
       <span>{children}</span>
-      {arrow && <ArrowRight aria-hidden="true" />}
+      {arrow === 'up' ? <ArrowUpRight aria-hidden="true" /> : arrow && <ArrowRight aria-hidden="true" />}
     </>
   )
 

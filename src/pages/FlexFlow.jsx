@@ -2,8 +2,8 @@ import {
   IdCard,
   CalendarCheck,
   CreditCard,
-  Package,
-  LineChart,
+  BadgeCheck,
+  ChartLine,
   Sparkles,
   Rocket,
   Dumbbell,
@@ -49,7 +49,7 @@ function PlanStack() {
     <div className="ff-plans" aria-hidden="true">
       {['Monthly', 'Quarterly', 'Annual'].map((p, i) => (
         <span key={p} style={{ '--i': i }}>
-          <Package /> {p}
+          <BadgeCheck /> {p}
         </span>
       ))}
     </div>
@@ -79,7 +79,7 @@ const bento = [
     visual: <BillingRows />,
   },
   {
-    icon: LineChart,
+    icon: ChartLine,
     title: 'Business Performance',
     text: 'Analyse revenue, renewals and growth trends for your fitness business.',
     size: 'normal',

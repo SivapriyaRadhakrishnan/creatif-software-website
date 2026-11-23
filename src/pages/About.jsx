@@ -1,20 +1,5 @@
-import {
-  Users,
-  Boxes,
-  Dumbbell,
-  Wallet,
-  Bot,
-  BarChart3,
-  MousePointerClick,
-  Link2,
-  Workflow,
-  LineChart,
-  TrendingUp,
-  LifeBuoy,
-  Minimize2,
-  Gauge,
-  Network,
-} from 'lucide-react'
+import { MousePointerClick, Shrink, Network, CircleQuestionMark } from 'lucide-react'
+import { SERVICE_ICONS as S, FEATURE_ICONS as F } from '../config/icons'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
 import SectionHeading from '../components/SectionHeading'
@@ -35,27 +20,27 @@ const benefits = [
     text: 'Clean, intuitive interfaces your team can pick up quickly, without long training sessions.',
   },
   {
-    icon: Link2,
+    icon: F.team,
     title: 'Connected teams',
     text: 'Sales, accounts, HR and operations work from the same up-to-date information.',
   },
   {
-    icon: Workflow,
+    icon: F.automation,
     title: 'Everyday automation',
     text: 'Routine tasks run automatically, reducing manual effort and costly errors.',
   },
   {
-    icon: LineChart,
+    icon: F.insights,
     title: 'Clear insights',
     text: 'Understand performance at a glance and make better decisions with your own data.',
   },
   {
-    icon: TrendingUp,
+    icon: F.growth,
     title: 'Grows with you',
     text: 'Flexible solutions that adapt as your business, team and processes evolve.',
   },
   {
-    icon: LifeBuoy,
+    icon: F.support,
     title: 'Ongoing support',
     text: 'A team that stays with you after go-live to help you get the most from your software.',
   },
@@ -70,14 +55,14 @@ const impact = [
 
 function HeroMosaic() {
   const tiles = [
-    { icon: Users, label: 'CRM' },
-    { icon: Boxes, label: 'ERP' },
-    { icon: Dumbbell, label: 'FlexFlow AI' },
+    { icon: S.crm, label: 'CRM' },
+    { icon: S.erp, label: 'ERP' },
+    { icon: S['flexflow-ai'], label: 'FlexFlow AI' },
     { icon: null },
-    { icon: Wallet, label: 'Kinetix Payroll' },
-    { icon: Bot, label: 'AI Chatbot' },
-    { icon: BarChart3, label: 'Insights' },
-    { icon: Network, label: 'Integrations' },
+    { icon: S['kinetix-payroll'], label: 'Kinetix Payroll' },
+    { icon: S['ai-chatbot'], label: 'AI Chatbot' },
+    { icon: F.insights, label: 'Insights' },
+    { icon: F.integration, label: 'Integrations' },
   ]
   return (
     <div className="mosaic" aria-hidden="true">
@@ -134,7 +119,7 @@ function Benefits() {
         <div className="benefits__grid">
           {benefits.map(({ icon: Icon, title, text }) => (
             <article className="benefit" key={title} onPointerMove={onMove}>
-              <span className="icon-badge icon-badge--red">
+              <span className="icon-badge icon-badge--glass">
                 <Icon aria-hidden="true" />
               </span>
               <h3 className="h3">{title}</h3>
@@ -176,12 +161,12 @@ export default function About() {
               <div className="bg-grid" />
               <div className="intro__pillars">
                 {[
-                  { icon: Minimize2, t: 'Reduce complexity' },
-                  { icon: Gauge, t: 'Improve efficiency' },
+                  { icon: Shrink, t: 'Reduce complexity' },
+                  { icon: F.efficiency, t: 'Improve efficiency' },
                   { icon: Network, t: 'Stay connected' },
                 ].map(({ icon: Icon, t }, i) => (
                   <div className="intro__pillar" key={t} data-parallax={[0.12, -0.06, 0.18][i]}>
-                    <span className="icon-badge icon-badge--red">
+                    <span className={`icon-badge ${i === 0 ? 'icon-badge--red' : 'icon-badge--accent'}`}>
                       <Icon aria-hidden="true" />
                     </span>
                     <strong>{t}</strong>
@@ -235,8 +220,11 @@ export default function About() {
         <div className="container faq-layout">
           <div className="faq-layout__side">
             <SectionHeading eyebrow="FAQ" title="Frequently Asked *Questions*" />
-            <p className="lead" data-anim="fade-up">
-              Can’t find what you’re looking for? Our team is happy to help.
+            <p className="lead faq-layout__lead" data-anim="fade-up">
+              <span className="icon-badge icon-badge--accent" aria-hidden="true">
+                <CircleQuestionMark />
+              </span>
+              <span>Can’t find what you’re looking for? Our team is happy to help.</span>
             </p>
             <div data-anim="fade-up">
               <Button to="/contact" variant="dark">

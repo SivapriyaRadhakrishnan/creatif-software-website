@@ -75,7 +75,7 @@ The form validates input but **does not send anything until an endpoint is confi
 | `data-parallax="0.15"` | scroll-linked drift (tablet/desktop only) |
 | `data-delay="0.2"` | extra delay |
 
-Section-specific choreography (hero timeline, pinned horizontal "Our Advantage", expanding "Built for your business" panel, ERP hub wiring, Kinetix process) lives next to each section in `useScrollAnimations` hooks.
+Section-specific choreography (hero timeline, "Our Advantage" rail, expanding "Built for your business" panel, ERP hub wiring, Kinetix process) lives next to each section in `useScrollAnimations` hooks.
 Everything runs inside `gsap.matchMedia`, so visitors with **reduced motion** enabled get fully visible, static content, and every animation is reverted when you leave a page.
 
 ## Deployment

@@ -1,4 +1,4 @@
-import { Bot, CheckCircle2, UserPlus } from 'lucide-react'
+import { Bot, CircleCheck, UserRoundPlus } from 'lucide-react'
 import Button from './Button'
 import { HeroDashboard } from './mockups/Dashboards'
 import { useScrollAnimations, gsap } from '../animations/scrollAnimations'
@@ -120,7 +120,7 @@ export default function Hero() {
           <div className="hero__float hero__float--1" aria-hidden="true">
             <div className="float-card float-card--sm float-slow">
               <span className="float-card__icon float-card__icon--green">
-                <CheckCircle2 />
+                <CircleCheck />
               </span>
               <span>
                 <strong>Payroll processed</strong>
@@ -131,7 +131,7 @@ export default function Hero() {
           <div className="hero__float hero__float--2" aria-hidden="true">
             <div className="float-card float-card--sm float-slower">
               <span className="float-card__icon">
-                <UserPlus />
+                <UserRoundPlus />
               </span>
               <span>
                 <strong>New lead captured</strong>

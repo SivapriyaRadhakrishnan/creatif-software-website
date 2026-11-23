@@ -1,4 +1,4 @@
-import { Hexagon } from 'lucide-react'
+import { BuildingComplex } from 'lucide-react'
 
 /**
  * Continuously scrolling client logo strip.
@@ -20,7 +20,7 @@ export default function LogoMarquee({ logos = PLACEHOLDERS, reverse = false }) {
             <img src={l.src} alt={hidden ? '' : l.name} loading="lazy" />
           ) : (
             <>
-              <Hexagon aria-hidden="true" />
+              <BuildingComplex aria-hidden="true" />
               <span>{l.name}</span>
             </>
           )}
