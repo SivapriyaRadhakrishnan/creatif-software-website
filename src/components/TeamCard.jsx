@@ -12,6 +12,8 @@ const initials = (name) =>
 /**
  * Team profile card. If `member.image` is missing or fails to load, a
  * branded placeholder is shown instead (no stock or generated faces).
+ * Layout: the card is a subgrid of the team grid (photo / name / role / bio
+ * rows), so every row lines up across all cards in the same grid row.
  */
 export default function TeamCard({ member }) {
   const [failed, setFailed] = useState(false)
@@ -25,8 +27,8 @@ export default function TeamCard({ member }) {
             src={member.image}
             alt={`Portrait of ${member.name}, ${member.role}`}
             loading="lazy"
-            width="480"
-            height="600"
+            width="720"
+            height="810"
             onError={() => setFailed(true)}
           />
         ) : (

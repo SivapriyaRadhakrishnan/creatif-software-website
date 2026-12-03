@@ -70,7 +70,7 @@ function Sidebar({ items, active = 0, dark }) {
   )
 }
 
-function AreaChart({ points, id, stroke = '#e41f34' }) {
+function AreaChart({ points, id, stroke = '#ed1b2f' }) {
   const w = 300
   const h = 110
   const max = Math.max(...points)
@@ -235,7 +235,7 @@ export function CRMContactCard() {
   return (
     <div className="float-card contact-card" aria-hidden="true">
       <div className="contact-card__head">
-        <span className="deal__avatar" style={{ background: '#e41f34' }}>
+        <span className="deal__avatar" style={{ background: '#ed1b2f' }}>
           K
         </span>
         <span>

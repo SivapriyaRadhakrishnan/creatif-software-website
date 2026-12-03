@@ -6,6 +6,7 @@ import SectionHeading from '../components/SectionHeading'
 import SplitText from '../components/SplitText'
 import Button from '../components/Button'
 import TeamCard from '../components/TeamCard'
+import CEOSection from '../components/CEOSection'
 import FAQ from '../components/FAQ'
 import Counter from '../components/Counter'
 import { SITE } from '../config/site'
@@ -199,6 +200,8 @@ export default function About() {
       </section>
 
       <Benefits />
+
+      <CEOSection />
 
       <section className="section team" id="team">
         <div className="container">

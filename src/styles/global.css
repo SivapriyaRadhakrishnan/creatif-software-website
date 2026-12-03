@@ -5,25 +5,26 @@
 
 :root {
   /* Brand */
-  --red: #e41f34;
-  --red-600: #c9172b;
+  --red: #ed1b2f;
+  --red-600: #d0152a;
   --red-700: #a11122;
   --red-400: #f0475a;
   --red-100: #fde4e7;
   --red-50: #fff4f5;
-  --red-glow: rgba(228, 31, 52, 0.28);
+  --red-glow: rgba(237, 27, 47, 0.28);
 
   /* Neutrals */
-  --ink: #0b0b0f;
+  --ink: #0b0b0f; /* dark surfaces; text uses --text */
   --ink-2: #15151c;
   --ink-3: #22222c;
-  --text: #15151c;
-  --muted: #5d5f6e;
+  --text: #17171b; /* dark text */
+  --muted: #666672; /* secondary text */
   --subtle: #8a8c99;
-  --line: #e7e7ee;
+  --line: #e5e5eb;
   --line-strong: #d6d6e0;
   --bg: #ffffff;
-  --bg-soft: #f6f6f9;
+  --bg-soft: #f4f4f7; /* card surfaces */
+  --bg-warm: #f8f7f7; /* light section background */
   --bg-tint: #fbf8f8;
 
   /* Type */
@@ -47,7 +48,7 @@
   --shadow-sm: 0 1px 2px rgba(11, 11, 15, 0.05), 0 2px 8px rgba(11, 11, 15, 0.04);
   --shadow: 0 2px 4px rgba(11, 11, 15, 0.04), 0 12px 32px -8px rgba(11, 11, 15, 0.12);
   --shadow-lg: 0 4px 8px rgba(11, 11, 15, 0.04), 0 32px 64px -16px rgba(11, 11, 15, 0.22);
-  --shadow-red: 0 10px 30px -10px rgba(228, 31, 52, 0.55);
+  --shadow-red: 0 10px 30px -10px rgba(237, 27, 47, 0.55);
 
   /* Layout */
   --container: 1240px;
@@ -146,7 +147,7 @@ h2,
 h3,
 h4 {
   font-family: var(--font-display);
-  color: var(--ink);
+  color: var(--text);
   letter-spacing: -0.025em;
   line-height: 1.08;
   font-weight: 800;
@@ -401,7 +402,7 @@ ul {
 
 .btn--primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 16px 36px -12px rgba(228, 31, 52, 0.7);
+  box-shadow: 0 16px 36px -12px rgba(237, 27, 47, 0.7);
 }
 
 .btn--primary:hover::after {
@@ -415,7 +416,7 @@ ul {
 
 .btn--ghost {
   background: transparent;
-  color: var(--ink);
+  color: var(--text);
   box-shadow: inset 0 0 0 1.5px var(--line-strong);
 }
 
@@ -426,7 +427,7 @@ ul {
 
 .btn--light {
   background: #fff;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .btn--light:hover {
@@ -464,7 +465,7 @@ ul {
   gap: 8px;
   font-family: var(--font-display);
   font-weight: 700;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .link-arrow__icon {
@@ -516,7 +517,7 @@ ul {
   border-radius: 999px;
   font-size: 0.88rem;
   font-weight: 600;
-  color: var(--ink);
+  color: var(--text);
   background: #fff;
   border: 1px solid var(--line);
   box-shadow: var(--shadow-sm);
@@ -552,7 +553,7 @@ ul {
   width: 52px;
   height: 52px;
   border-radius: 14px;
-  color: var(--ink);
+  color: var(--text);
   background: linear-gradient(160deg, #fff, var(--bg-soft));
   box-shadow:
     inset 0 0 0 1px var(--line),
@@ -576,7 +577,7 @@ ul {
   color: var(--red);
   background: linear-gradient(160deg, #fff, var(--red-50));
   box-shadow:
-    inset 0 0 0 1px rgba(228, 31, 52, 0.22),
+    inset 0 0 0 1px rgba(237, 27, 47, 0.22),
     0 1px 2px rgba(11, 11, 15, 0.05);
 }
 
@@ -634,7 +635,7 @@ ul {
 }
 
 .orb--red {
-  background: radial-gradient(circle, rgba(228, 31, 52, 0.55), transparent 70%);
+  background: radial-gradient(circle, rgba(237, 27, 47, 0.55), transparent 70%);
 }
 
 .orb--warm {
@@ -661,7 +662,7 @@ ul {
 .field label {
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .field input,
@@ -669,7 +670,7 @@ ul {
   width: 100%;
   font: inherit;
   font-size: 1rem;
-  color: var(--ink);
+  color: var(--text);
   background: var(--bg-soft);
   border: 1.5px solid transparent;
   border-radius: 12px;
@@ -700,7 +701,7 @@ ul {
   outline: none;
   background: #fff;
   border-color: var(--red);
-  box-shadow: 0 0 0 4px rgba(228, 31, 52, 0.12);
+  box-shadow: 0 0 0 4px rgba(237, 27, 47, 0.12);
 }
 
 .field[data-invalid='true'] input,

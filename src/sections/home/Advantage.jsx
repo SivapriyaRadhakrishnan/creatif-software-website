@@ -92,22 +92,16 @@ export default function Advantage() {
         </div>
 
         <div className="adv__grid" data-stagger="0.12">
-          {items.map(({ icon: Icon, title, text }, i) => (
+          {items.map(({ icon: Icon, title, text }) => (
             <article className="adv__item" key={title}>
               <motion.div
                 className="adv__card"
                 whileHover={reduce ? undefined : { y: -6 }}
                 transition={{ type: 'spring', stiffness: 320, damping: 26 }}
               >
-                <div className="adv__card-top">
-                  <span className="adv__icon">
-                    <Icon aria-hidden="true" />
-                  </span>
-                  <span className="adv__num" aria-hidden="true">
-                    {String(i + 1).padStart(2, '0')}
-                    <small>/04</small>
-                  </span>
-                </div>
+                <span className="adv__icon">
+                  <Icon aria-hidden="true" />
+                </span>
                 <h3 className="adv__title">{title}</h3>
                 <p className="adv__text">{text}</p>
                 <span className="adv__accent" aria-hidden="true" />

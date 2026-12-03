@@ -106,7 +106,7 @@
 
 .nav__link:hover,
 .nav__link.is-active {
-  color: var(--ink);
+  color: var(--text);
 }
 
 .nav__pill {
@@ -252,7 +252,7 @@
   display: block;
   font-family: var(--font-display);
   font-size: 0.95rem;
-  color: var(--ink);
+  color: var(--text);
   line-height: 1.3;
 }
 
@@ -269,7 +269,7 @@
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  color: var(--ink);
+  color: var(--text);
   background: #fff;
   box-shadow:
     inset 0 0 0 1px var(--line),
@@ -290,8 +290,8 @@
 .dropdown__item.is-active .dropdown__icon {
   color: var(--red);
   box-shadow:
-    inset 0 0 0 1px rgba(228, 31, 52, 0.25),
-    0 4px 12px -6px rgba(228, 31, 52, 0.45);
+    inset 0 0 0 1px rgba(237, 27, 47, 0.25),
+    0 4px 12px -6px rgba(237, 27, 47, 0.45);
 }
 
 .dropdown__item:hover .dropdown__icon {
@@ -326,8 +326,8 @@
   border-radius: 16px;
   color: #b9bac6;
   background:
-    radial-gradient(120% 70% at 100% 0%, rgba(228, 31, 52, 0.42), transparent 60%),
-    radial-gradient(80% 50% at 0% 100%, rgba(228, 31, 52, 0.14), transparent 70%),
+    radial-gradient(120% 70% at 100% 0%, rgba(237, 27, 47, 0.42), transparent 60%),
+    radial-gradient(80% 50% at 0% 100%, rgba(237, 27, 47, 0.14), transparent 70%),
     linear-gradient(165deg, var(--ink-3), var(--ink));
   overflow: hidden;
 }
@@ -489,14 +489,14 @@
   font-family: var(--font-display);
   font-size: 0.72rem;
   font-weight: 700;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .showcase__screen {
   position: relative;
   height: 150px;
   background:
-    radial-gradient(circle at 90% 10%, rgba(228, 31, 52, 0.1), transparent 55%),
+    radial-gradient(circle at 90% 10%, rgba(237, 27, 47, 0.1), transparent 55%),
     linear-gradient(180deg, #fff, var(--bg-soft));
 }
 
@@ -563,7 +563,7 @@
   display: block;
   font-family: var(--font-display);
   font-size: 0.8rem;
-  color: var(--ink);
+  color: var(--text);
   line-height: 1.3;
 }
 
@@ -695,7 +695,7 @@
   font-size: 1.75rem;
   font-weight: 800;
   letter-spacing: -0.03em;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .mobile-menu__link.is-active {
@@ -784,7 +784,7 @@
   width: 900px;
   height: 600px;
   translate: -50% 0;
-  background: radial-gradient(closest-side, rgba(228, 31, 52, 0.22), transparent);
+  background: radial-gradient(closest-side, rgba(237, 27, 47, 0.22), transparent);
   pointer-events: none;
 }
 
@@ -1055,7 +1055,7 @@
   display: block;
   font-family: var(--font-display);
   font-size: 0.9rem;
-  color: var(--ink);
+  color: var(--text);
   line-height: 1.3;
 }
 
@@ -1144,7 +1144,7 @@
   height: 220px;
   overflow: hidden;
   background:
-    radial-gradient(circle at 85% 15%, rgba(228, 31, 52, 0.14), transparent 55%),
+    radial-gradient(circle at 85% 15%, rgba(237, 27, 47, 0.14), transparent 55%),
     linear-gradient(180deg, var(--bg-soft), #fff);
   border-bottom: 1px solid var(--line);
 }
@@ -1204,7 +1204,7 @@
 
 .service-card:hover .service-card__body .icon-badge {
   color: var(--red);
-  border-color: rgba(228, 31, 52, 0.3);
+  border-color: rgba(237, 27, 47, 0.3);
 }
 
 .service-card__body p {
@@ -1228,7 +1228,7 @@
   font-size: clamp(2.6rem, 2rem + 2.4vw, 4rem);
   letter-spacing: -0.045em;
   line-height: 1;
-  color: var(--ink);
+  color: var(--text);
   font-variant-numeric: tabular-nums;
 }
 
@@ -1297,7 +1297,7 @@
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 1.06rem;
-  color: var(--ink);
+  color: var(--text);
   letter-spacing: -0.01em;
   line-height: 1.4;
 }
@@ -1309,7 +1309,7 @@
   height: 36px;
   border-radius: 50%;
   background: var(--bg-soft);
-  color: var(--ink);
+  color: var(--text);
   flex-shrink: 0;
   transition:
     background 0.3s,
@@ -1371,15 +1371,27 @@
   white-space: nowrap;
 }
 
+
 .logo-slot img {
-  max-height: 40px;
+  max-width: 150px;
+  max-height: 45px;
   width: auto;
-  filter: grayscale(1);
-  opacity: 0.7;
-  transition:
-    filter 0.3s,
-    opacity 0.3s;
+  height: auto;
+  object-fit: contain;
+
+  /* Preserve original brand colours */
+  filter: none;
+  opacity: 1;
+
+  transition: transform 0.3s ease;
 }
+
+.logo-slot:hover img {
+  filter: none;
+  opacity: 1;
+  transform: scale(1.05);
+}
+
 
 .logo-slot:hover img {
   filter: none;
@@ -1488,7 +1500,7 @@
   font-size: clamp(1.2rem, 1rem + 0.9vw, 1.65rem);
   letter-spacing: -0.02em;
   line-height: 1.45;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .testi__quote.is-placeholder p {
@@ -1517,7 +1529,7 @@
 .testi__author strong {
   display: block;
   font-family: var(--font-display);
-  color: var(--ink);
+  color: var(--text);
 }
 
 .testi__author small {
@@ -1608,6 +1620,7 @@
   display: flex;
   flex-direction: column;
   height: 100%;
+  min-width: 0;
   background: #fff;
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
@@ -1626,7 +1639,8 @@
 
 .team-card__media {
   position: relative;
-  aspect-ratio: 4 / 5;
+  width: 100%;
+  aspect-ratio: 8 / 9;
   overflow: hidden;
   background: var(--bg-soft);
 }
@@ -1635,7 +1649,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: top center;
+  object-position: center top;
   transition: transform 0.9s var(--ease-out);
 }
 
@@ -1666,7 +1680,7 @@
   align-content: center;
   gap: 14px;
   background:
-    radial-gradient(circle at 50% 38%, rgba(228, 31, 52, 0.1), transparent 60%),
+    radial-gradient(circle at 50% 38%, rgba(237, 27, 47, 0.1), transparent 60%),
     repeating-linear-gradient(135deg, transparent 0 14px, rgba(11, 11, 15, 0.025) 14px 15px),
     var(--bg-soft);
   transition: transform 0.9s var(--ease-out);
@@ -1687,7 +1701,7 @@
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 2rem;
-  color: var(--ink);
+  color: var(--text);
   letter-spacing: -0.02em;
 }
 
@@ -1715,7 +1729,7 @@
   backdrop-filter: blur(8px);
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--ink);
+  color: var(--text);
   opacity: 0;
   transform: translateY(10px);
   transition:
@@ -1729,27 +1743,54 @@
 }
 
 .team-card__body {
-  display: grid;
-  gap: 4px;
-  padding: 22px 22px 26px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.team-card__name,
+.team-card__role,
+.team-card__bio {
+  padding-inline: 24px;
+  overflow-wrap: anywhere;
 }
 
 .team-card__name {
+  padding-top: 22px;
   font-size: 1.15rem;
+  line-height: 1.3;
   letter-spacing: -0.02em;
 }
 
 .team-card__role {
+  padding-top: 6px;
   font-size: 0.88rem;
   font-weight: 700;
+  line-height: 1.4;
   color: var(--red);
 }
 
 .team-card__bio {
-  margin-top: 8px;
+  padding-top: 14px;
+  padding-bottom: 26px;
   font-size: 0.92rem;
   color: var(--muted);
-  line-height: 1.6;
+  line-height: 1.65;
+}
+
+/* Where subgrid is supported, each card shares the team grid's rows:
+   photo / name / role / bio. Names, roles and bios then start at the same
+   height in every card of a row, even when one role wraps to two lines. */
+@supports (grid-template-rows: subgrid) {
+  .team-card {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  .team-card__body {
+    display: contents;
+  }
 }
 
 /* ---------- CTA ---------- */
@@ -1789,7 +1830,7 @@
   width: 900px;
   height: 600px;
   translate: -50% 0;
-  background: radial-gradient(closest-side, rgba(228, 31, 52, 0.55), transparent);
+  background: radial-gradient(closest-side, rgba(237, 27, 47, 0.55), transparent);
 }
 
 .cta__ring {
@@ -1811,7 +1852,7 @@
   bottom: -220px;
   left: -120px;
   border-style: solid;
-  border-color: rgba(228, 31, 52, 0.3);
+  border-color: rgba(237, 27, 47, 0.3);
 }
 
 .cta__content {

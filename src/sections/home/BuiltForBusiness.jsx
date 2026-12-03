@@ -3,11 +3,24 @@ import SplitText from '../../components/SplitText'
 import Button from '../../components/Button'
 import { useScrollAnimations, gsap } from '../../animations/scrollAnimations'
 
-const words = ['Customers', 'Sales', 'Billing', 'Payroll', 'Automation', 'Insights']
+// Marquee words, alternating solid black and solid Creatif red.
+const words = [
+  ['Customers', 'black'],
+  ['Sales', 'red'],
+  ['Billing', 'black'],
+  ['Automation', 'red'],
+  ['Insights', 'black'],
+  ['Employees', 'red'],
+]
+// One loop "half" repeats the list twice so it is always wider than the
+// viewport; the track holds two identical halves and slides by exactly -50%,
+// which makes the loop seamless.
+const loopHalf = [...words, ...words]
 
 /**
  * Full-bleed dark section. On scroll the inset card expands to the full
- * viewport width and a band of capability words slides across.
+ * viewport width. A light marquee band of capability words loops
+ * continuously along the bottom (CSS animation, paused for reduced motion).
  */
 export default function BuiltForBusiness() {
   const ref = useScrollAnimations(({ motion, desktop }, scope) => {
@@ -21,15 +34,6 @@ export default function BuiltForBusiness() {
         clipPath: 'inset(0% 0% 0% 0% round 0px)',
         ease: 'none',
         scrollTrigger: { trigger: scope, start: 'top 90%', end: 'top 15%', scrub: 0.6 },
-      },
-    )
-    gsap.fromTo(
-      q('.built__band-track'),
-      { xPercent: 0 },
-      {
-        xPercent: -35,
-        ease: 'none',
-        scrollTrigger: { trigger: scope, start: 'top bottom', end: 'bottom top', scrub: true },
       },
     )
     gsap.from(q('.built__ui'), {
@@ -109,11 +113,15 @@ export default function BuiltForBusiness() {
 
         <div className="built__band" aria-hidden="true">
           <div className="built__band-track">
-            {[...words, ...words, ...words].map((w, i) => (
-              <span key={i}>
-                {w}
-                <i />
-              </span>
+            {[0, 1].map((half) => (
+              <div className="built__band-group" key={half}>
+                {loopHalf.map(([w, tone], i) => (
+                  <span className={`built__word built__word--${tone}`} key={i}>
+                    {w}
+                    <i />
+                  </span>
+                ))}
+              </div>
             ))}
           </div>
         </div>

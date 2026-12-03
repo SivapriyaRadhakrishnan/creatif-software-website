@@ -36,14 +36,15 @@ npm run lint
 | Brand colours, type scale, spacing | `src/styles/global.css` (`:root` tokens) |
 
 ### Team photos
-Put portraits in `public/images/team/` (4:5 portrait works best, `.webp` recommended) and set the `image` path in `src/data/team.js`.
-Rashin, Ameen and Thanzeeb already point to `rashin.webp`, `ameen.webp` and `thanzeeb.webp`. Until a file exists, a branded "Photo coming soon" placeholder is shown automatically.
+Portraits live in `public/images/team/` as 720x810 (8:9) `.webp` files, and each `image` path is set in `src/data/team.js`.
+Each photo is cropped so the eye line sits at about the same height in every card. For a new member, export a similar 8:9 crop and set the path.
+If a file is missing, a branded "Photo coming soon" placeholder is shown automatically.
 
 ### Client logos
 `<LogoMarquee />` in `src/sections/home/Impact.jsx` shows labelled placeholders. Pass real logos:
 
 ```jsx
-<LogoMarquee logos={[{ name: 'Client name', src: '/images/clients/client.svg' }]} />
+<LogoMa rquee logos={[{ name: 'Client name', src: '/images/clients/client.svg' }]} />
 ```
 
 ### Testimonials

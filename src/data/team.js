@@ -1,7 +1,7 @@
 /**
  * Team members. `image: null` shows a branded placeholder.
- * To add a photo later: drop a portrait (4:5 ratio works best) into
- * public/images/team/ and set the path below, e.g. '/images/team/govind.webp'.
+ * Photos are 720x810 (8:9) WebP portraits cropped so every person's eye line
+ * sits at roughly the same height. The original PNGs are not used by the site.
  */
 export const team = [
   {
@@ -23,33 +23,33 @@ export const team = [
     image: '/images/team/thanzeeb.webp',
   },
   {
-    name: 'Govind Raj T R',
-    role: 'Content Strategist',
-    bio: 'Develops content strategies that connect ideas with the right audience, strengthen brand communication, and drive meaningful engagement.',
-    image: null,
+    name: 'Ameer Beeran',
+    role: 'Web Developer',
+    bio: 'Builds reliable software solutions with a focus on functionality, performance, and seamless user experiences.',
+    image: '/images/team/ameer.webp',
   },
   {
     name: 'Sivapriya M R',
     role: 'Web Developer',
     bio: 'Develops modern, responsive websites and software interfaces with a focus on clean design, usability, and performance.',
-    image: null,
-  },
-  {
-    name: 'Ameer Beeran',
-    role: 'Web Developer',
-    bio: 'Builds reliable software solutions with a focus on functionality, performance, and seamless user experiences.',
-    image: null,
+    image: '/images/team/siva.webp',
   },
   {
     name: 'Noble Varghese',
     role: 'Visual Content Creator',
     bio: 'Creates engaging visual content that brings ideas to life through creative design, storytelling, and impactful visuals.',
-    image: null,
+    image: '/images/team/noble.webp',
   },
   {
     name: 'Sai Krishna N',
     role: 'Digital Marketing Executive',
     bio: 'Develops and executes digital marketing strategies to strengthen brand visibility, engage audiences, and drive business growth through effective online campaigns.',
-    image: null,
+    image: '/images/team/sai.webp',
+  },
+  {
+    name: 'Najeeb K',
+    role: 'Software Developer',
+    bio: 'Develops and maintains modern software applications, creating reliable, user-friendly solutions that improve business operations and deliver seamless digital experiences.',
+    image: '/images/team/najeeb.webp',
   },
 ]
