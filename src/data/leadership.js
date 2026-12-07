@@ -15,7 +15,7 @@ export const ceo = {
   role: 'Founder & Chief Executive Officer',
   image: '/images/team/ceo-portrait.webp',
   intro: [
-    'Creatif Digital Solutions was founded with a clear purpose: to give growing businesses software that is practical, dependable and easy to use. Our founder leads the company with a focus on understanding how businesses really work before building the tools that support them.',
+    'Software Solutions was founded with a clear purpose: to give growing businesses software that is practical, dependable and easy to use. Our founder leads the company with a focus on understanding how businesses really work before building the tools that support them.',
     'That vision shapes everything we build, from CRM and ERP to payroll and AI-powered automation, and a long-term commitment to helping every client grow with confidence through technology.',
   ],
   quote:

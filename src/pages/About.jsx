@@ -113,8 +113,8 @@ function Benefits() {
       <div className="container z-1">
         <SectionHeading
           eyebrow="WHY BUSINESSES CHOOSE US"
-          title="The Creatif *Advantage*"
-          description="Every Creatif product is designed around one idea: technology should make running your business simpler."
+          title="The Software Solutions *Advantage*"
+          description="Every Software Solutions product is designed around one idea: technology should make running your business simpler."
           align="center"
         />
         <div className="benefits__grid">
@@ -137,12 +137,12 @@ export default function About() {
   return (
     <Page
       title="About Us"
-      description="Creatif Digital Solutions builds practical software that simplifies everyday business operations, connects teams, and helps businesses grow with confidence. Meet our team."
+      description="Software Solutions builds practical software that simplifies everyday business operations, connects teams, and helps businesses grow with confidence. Meet our team."
     >
       <PageHero
         eyebrow="ABOUT US"
         title={'Smart Software.\n*Smarter* Business.'}
-        description="Creatif Digital Solutions builds practical software solutions that simplify everyday business operations, connect teams, and help businesses work smarter and grow with confidence."
+        description="Software Solutions builds practical software solutions that simplify everyday business operations, connect teams, and help businesses work smarter and grow with confidence."
         actions={
           <>
             <Button to="/contact">Work With Us</Button>
@@ -208,7 +208,7 @@ export default function About() {
           <SectionHeading
             eyebrow="OUR TEAM"
             title="Meet Our *Team*"
-            description="The people behind Creatif: designers, developers, strategists and managers working together to build software that makes a difference."
+            description="The people behind Software Solutions: designers, developers, strategists and managers working together to build software that makes a difference."
             align="center"
           />
           <div className="team__grid" data-stagger="0.08">

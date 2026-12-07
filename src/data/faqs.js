@@ -6,11 +6,11 @@
 
 export const aboutFaqs = [
   {
-    q: 'What software solutions does Creatif offer?',
-    a: 'Creatif Digital Solutions offers business-focused software solutions including CRM, ERP, FlexFlow AI, Kinetix Payroll System, and AI Chatbot solutions. Each is designed to simplify specific business operations and improve overall efficiency.',
+    q: 'What software solutions do you offer?',
+    a: 'Software Solutions offers business-focused software solutions including CRM, ERP, FlexFlow AI, Kinetix Payroll System, and AI Chatbot solutions. Each is designed to simplify specific business operations and improve overall efficiency.',
   },
   {
-    q: 'How can Creatif software help my business?',
+    q: 'How can Software Solutions help my business?',
     a: 'Our software brings customers, sales, billing, employees, payroll and everyday workflows into one connected ecosystem. That means less manual work, fewer errors, and a clearer view of how your business is performing, so your team can focus on growth.',
   },
   {
@@ -23,10 +23,10 @@ export const aboutFaqs = [
   },
   {
     q: 'Can Creatif integrate with our existing systems?',
-    a: 'In many cases, yes. Share details of the tools you currently use and our team will review the best way to connect them with your Creatif software.',
+    a: 'In many cases, yes. Share details of the tools you currently use and our team will review the best way to connect them with your software.',
   },
   {
-    q: 'Is our business data secure with Creatif?',
+    q: 'Is our business data secure?',
     a: 'Protecting your business data is a priority in how we design and deliver our software. Our team can walk you through how access, storage and backups are handled for the solution you choose.',
   },
   {
@@ -37,19 +37,19 @@ export const aboutFaqs = [
 
 export const contactFaqs = [
   {
-    q: 'What software solutions does Creatif offer?',
-    a: 'Creatif provides a range of smart software solutions including CRM, ERP, AI-powered tools, payroll systems, and business automation solutions designed to simplify and improve everyday operations.',
+    q: 'What software solutions does Software Solutions offer?',
+    a: 'Software Solutions provides a range of smart software solutions including CRM, ERP, AI-powered tools, payroll systems, and business automation solutions designed to simplify and improve everyday operations.',
   },
   {
-    q: 'Can Creatif build software for my specific business needs?',
+    q: 'Can Software Solutions build software for my specific business needs?',
     a: 'Yes. Tell us how your business operates and what you need to simplify. We will recommend the right solution and tailor it to your workflows.',
   },
   {
-    q: 'What services does Creatif provide?',
+    q: 'What services do you provide?',
     a: 'We provide CRM software, ERP software, FlexFlow AI for fitness businesses, the Kinetix Payroll System and AI Chatbot solutions, along with the guidance to set them up around your business.',
   },
   {
-    q: 'How can I get started with Creatif?',
+    q: 'How can I get started with Software Solutions?',
     a: 'Send us a message using the form on this page, email us, or give us a call. Our team will get in touch to understand your requirements and suggest the next steps.',
   },
   {
@@ -57,11 +57,11 @@ export const contactFaqs = [
     a: 'Yes. We stay with you after launch to answer questions, help your team get comfortable, and support improvements as your needs change.',
   },
   {
-    q: 'Why should I choose Creatif?',
+    q: 'Why should I choose Software Solutions?',
     a: 'We combine practical technology with a simple user experience. Our solutions are built to reduce complexity, connect your teams, and grow with your business, all within one connected ecosystem.',
   },
   {
     q: 'Can Creatif integrate software with existing systems?',
-    a: 'Often, yes. Let us know which systems you already use and our team will assess how best to connect them with your Creatif solution.',
+    a: 'Often, yes. Let us know which systems you already use and our team will assess how best to connect them with your solution.',
   },
 ]

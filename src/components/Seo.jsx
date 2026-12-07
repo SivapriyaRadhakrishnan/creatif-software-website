@@ -14,7 +14,7 @@ const setMeta = (selector, attr, value) => {
 /** Sets the page title and description for each route. */
 export default function Seo({ title, description }) {
   useEffect(() => {
-    const full = title ? `${title} | Creatif Digital Solutions` : 'Creatif Digital Solutions | Smart Business Software'
+    const full = title ? `${title} | Software Solutions` : 'Software Solutions | Smart Business Software'
     document.title = full
     if (description) {
       setMeta('meta[name="description"]', 'content', description)

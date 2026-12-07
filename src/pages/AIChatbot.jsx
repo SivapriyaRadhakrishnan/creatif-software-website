@@ -120,13 +120,13 @@ export default function AIChatbot() {
   return (
     <Page
       title="AI Chatbot"
-      description="Automate customer conversations with Creatif's intelligent AI chatbot that answers questions, supports customers and keeps your business connected, anytime, anywhere."
+      description="Automate customer conversations with Software Solutions' intelligent AI chatbot that answers questions, supports customers and keeps your business connected, anytime, anywhere."
       className="page--chatbot"
     >
       <ServiceHero
         eyebrow="AI CHATBOT"
         title={'Smarter Conversations.\nBetter Customer *Experiences.*'}
-        description="Automate customer conversations with an intelligent AI chatbot that answers questions, supports your customers, and helps your business stay connected — anytime, anywhere."
+        description="Automate customer conversations with an intelligent AI chatbot that answers questions, supports your customers, and helps your business stay connected â€” anytime, anywhere."
         cta="Build Smarter. Grow Faster"
         layout="split"
         visual={<HeroChat />}
@@ -150,7 +150,7 @@ export default function AIChatbot() {
       <CTASection
         eyebrow="AI CHATBOT"
         title="Build Smarter. Grow *Faster.*"
-        description="Give your customers instant answers and your team more time. Let’s build your AI chatbot."
+        description="Give your customers instant answers and your team more time. Letâ€™s build your AI chatbot."
         button="Build Smarter. Grow Faster"
       />
     </Page>

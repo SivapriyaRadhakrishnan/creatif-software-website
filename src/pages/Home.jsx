@@ -14,7 +14,7 @@ import { services } from '../data/services'
 export default function Home() {
   return (
     <Page
-      description="Creatif Digital Solutions builds CRM, ERP, payroll, FlexFlow AI and AI chatbot software that brings your customers, sales, billing, employees and workflows into one smart ecosystem."
+      description="Software Solutions builds CRM, ERP, payroll, FlexFlow AI and AI chatbot software that brings your customers, sales, billing, employees and workflows into one smart ecosystem."
     >
       <Hero />
 

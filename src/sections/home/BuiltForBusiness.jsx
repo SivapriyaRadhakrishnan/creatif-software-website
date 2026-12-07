@@ -73,7 +73,7 @@ export default function BuiltForBusiness() {
             className="lead built__lead"
             mode="lines"
             data-delay="0.2"
-            text="From customer management to sales, billing, payroll and AI-powered automation, Creatif brings everything your business needs into one connected ecosystem."
+            text="From customer management to sales, billing, payroll and AI-powered automation, Software Solutions brings everything your business needs into one connected ecosystem."
           />
           <div data-anim="fade-up" data-delay="0.3">
             <Button href="#solutions" variant="light">

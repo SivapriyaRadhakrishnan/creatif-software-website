@@ -80,15 +80,15 @@ export default function WhyCreatif() {
       <div className="container why__grid">
         <div className="why__sticky">
           <SectionHeading
-            eyebrow="WHY CREATIF"
+            eyebrow="WHY SOFTWARE SOLUTIONS"
             title="Smart Solutions. *Stronger* Businesses."
-            description="From customer management to payroll and AI-powered automation, Creatif brings your essential business operations together in one connected ecosystem."
+            description="From customer management to payroll and AI-powered automation, Software Solutions brings your essential business operations together in one connected ecosystem."
           />
           <div className="orbit" aria-hidden="true">
             <span className="orbit__ring orbit__ring--outer" />
             <span className="orbit__ring orbit__ring--inner" />
             <div className="orbit__core">
-              <strong>Creatif</strong>
+              <strong>Software</strong>
               <small>Ecosystem</small>
             </div>
             {services.map((s, i) => {

@@ -55,7 +55,7 @@ export default function Contact() {
   return (
     <Page
       title="Contact Us"
-      description="Have a project in mind? Contact Creatif Digital Solutions at CIASL Business Centre, CIAL Aero Park, and let's build smart software for your business together."
+      description="Have a project in mind? Contact Software Solutions at CIASL Business Centre, CIAL Aero Park, and let's build smart software for your business together."
     >
       <PageHero
         eyebrow="CONTACT US"
@@ -132,7 +132,7 @@ export default function Contact() {
               <span className="icon-badge icon-badge--accent" aria-hidden="true">
                 <CircleQuestionMark />
               </span>
-              <span>Quick answers about working with Creatif. Still curious? Just ask.</span>
+              <span>Quick answers about working with Software Solutions. Still curious? Just ask.</span>
             </p>
             <div data-anim="fade-up">
               <Button href={`mailto:${SITE.email}`} variant="dark">

@@ -63,7 +63,7 @@ export default function AboutPreview() {
             className="about-preview__heading"
           />
           <p className="lead" data-anim="fade-up">
-            Creatif Digital Solutions builds practical software solutions that simplify everyday business operations,
+            Software Solutions builds practical software solutions that simplify everyday business operations,
             connect teams, and help businesses work smarter and grow with confidence.
           </p>
           <ul className="highlights" data-stagger="0.06">

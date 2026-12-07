@@ -2,7 +2,7 @@
 
 export const SITE = {
   brand: 'Creatif Digital Solutions',
-  footerName: 'Creatif Business Solutions',
+  footerName: 'Software Solutions',
   logo: '/images/creatif_logo.webp',
   email: 'creatifdigitalsolution@gmail.com',
   phoneDisplay: '+9072272293',
@@ -10,7 +10,7 @@ export const SITE = {
   // e.g. change to 'tel:+919072272293' once the full number is verified.
   phoneHref: 'tel:9072272293',
   address: ['First Floor, CIASL Business Centre, CIAL', 'Aero Park'],
-  copyright: '© Copyright 2026. All rights reserved by Creatif Digital Solutions.',
+  copyright: 'Â© Copyright 2026. All rights reserved by Software Solutions.',
 }
 
 // TODO: add the real profile URLs. Until an href is set, the icon is shown
