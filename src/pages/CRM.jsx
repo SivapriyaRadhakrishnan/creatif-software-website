@@ -99,15 +99,15 @@ function CustomerJourney() {
 export default function CRM() {
   return (
     <Page
-      title="CRM Software"
-      description="Creatif CRM helps you manage customer details, track work progress, organise follow-ups and keep your entire customer journey connected in one place."
+      title="CUSTOMIZED CRM SOFTWARE"
+      description="CUSTOMIZED CRM SOFTWARE helps you manage customer details, track work progress, organise follow-ups and keep your entire customer journey connected in one place."
       className="page--crm"
     >
       <ServiceHero
-        eyebrow="CRM SOFTWARE"
+        eyebrow="CUSTOMIZED CRM SOFTWARE"
         title={'Build Stronger Relationships.\n*Grow* Your Business.'}
         description="A powerful CRM solution that helps you manage customer details, track work progress, organize follow-ups, and keep your entire customer journey connected in one place."
-        cta="Explore CRM Solutions"
+        cta="Explore CUSTOMIZED CRM SOFTWARE"
         layout="split"
         chips={[
           { icon: UsersRound, label: 'Customers' },
@@ -142,7 +142,7 @@ export default function CRM() {
         <div className="container split z-1">
           <div>
             <SectionHeading
-              eyebrow="WHY CRM"
+              eyebrow="WHY CUSTOMIZED CRM SOFTWARE"
               title="Never Lose Track of a *Customer* Again"
               description="When customer information lives in spreadsheets, notebooks and inboxes, opportunities get missed. A CRM brings it all together so your team can act faster and serve better."
             />
@@ -166,10 +166,10 @@ export default function CRM() {
       </section>
 
       <CTASection
-        eyebrow="CRM SOFTWARE"
+        eyebrow="CUSTOMIZED CRM SOFTWARE"
         title="Ready to Build *Stronger* Customer Relationships?"
-        description="See how Creatif CRM can organise your customers, follow-ups and sales in one place."
-        button="Explore CRM Solutions"
+        description="See how CUSTOMIZED CRM SOFTWARE can organise your customers, follow-ups and sales in one place."
+        button="Explore CUSTOMIZED CRM SOFTWARE"
       />
     </Page>
   )

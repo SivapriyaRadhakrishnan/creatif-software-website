@@ -118,7 +118,7 @@ export default function Contact() {
       <CTASection
         eyebrow="LET'S BUILD TOGETHER"
         title={"Let's Build *Together*"}
-        description="From CRM and ERP to payroll and AI-powered automation, we’ll help you find the right software for your business."
+        description="From CUSTOMIZED CRM SOFTWARE and CUSTOMIZED ERP SOFTWARE to PAYROLL SYSTEM and AI-powered automation, we’ll help you find the right software for your business."
         button="Get Started"
         to="/contact#contact-form"
         secondary={{ label: 'Explore Solutions', to: '/#solutions' }}

@@ -91,7 +91,7 @@ function ConversationFlow() {
         <SectionHeading
           eyebrow="WHY AI CHATBOT"
           title="Always On. Always *Helpful.*"
-          description="Your customers expect quick answers. An AI chatbot responds instantly, handles routine questions, and keeps your business connected, anytime, anywhere."
+          description="Your customers expect quick answers. AI CHATBOT responds instantly, handles routine questions, and keeps your business connected, anytime, anywhere."
           align="center"
         />
         <ol className="flowline">
@@ -119,14 +119,14 @@ function ConversationFlow() {
 export default function AIChatbot() {
   return (
     <Page
-      title="AI Chatbot"
-      description="Automate customer conversations with Software Solutions' intelligent AI chatbot that answers questions, supports customers and keeps your business connected, anytime, anywhere."
+      title="AI CHATBOT"
+      description="Automate customer conversations with AI CHATBOT, which answers questions, supports customers and keeps your business connected, anytime, anywhere."
       className="page--chatbot"
     >
       <ServiceHero
         eyebrow="AI CHATBOT"
         title={'Smarter Conversations.\nBetter Customer *Experiences.*'}
-        description="Automate customer conversations with an intelligent AI chatbot that answers questions, supports your customers, and helps your business stay connected â€” anytime, anywhere."
+        description="Automate customer conversations with an intelligent AI CHATBOT that answers questions, supports your customers, and helps your business stay connected anytime, anywhere."
         cta="Build Smarter. Grow Faster"
         layout="split"
         visual={<HeroChat />}
@@ -150,7 +150,7 @@ export default function AIChatbot() {
       <CTASection
         eyebrow="AI CHATBOT"
         title="Build Smarter. Grow *Faster.*"
-        description="Give your customers instant answers and your team more time. Letâ€™s build your AI chatbot."
+        description="Give your customers instant answers and your team more time with an AI CHATBOT tailored to your business."
         button="Build Smarter. Grow Faster"
       />
     </Page>

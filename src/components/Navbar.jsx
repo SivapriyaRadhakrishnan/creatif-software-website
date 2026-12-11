@@ -158,7 +158,7 @@ export default function Navbar() {
         className={`nav ${solid ? "nav--scrolled" : ""} ${DARK_HERO_ROUTES.includes(pathname) ? "nav--opaque" : ""} ${hidden && !dropdown && !mobileOpen ? "nav--hidden" : ""}`}
       >
         <div className="container nav__inner">
-          <Logo height={42} />
+          <Logo height={50} />
 
           <nav className="nav__links" aria-label="Main">
             <ul>

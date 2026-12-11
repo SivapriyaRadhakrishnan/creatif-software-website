@@ -25,7 +25,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer__top">
           <div className="footer__brand">
-            <Logo plate height={40} />
+            <Logo className="logo--footer" height={72} />
             <p className="footer__name">{SITE.footerName}</p>
             <p className="footer__tag">
               Smart software that brings customers, sales, billing, employees and payroll into one connected ecosystem.

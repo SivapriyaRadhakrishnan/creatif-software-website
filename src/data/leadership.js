@@ -16,7 +16,7 @@ export const ceo = {
   image: '/images/team/ceo-portrait.webp',
   intro: [
     'Software Solutions was founded with a clear purpose: to give growing businesses software that is practical, dependable and easy to use. Our founder leads the company with a focus on understanding how businesses really work before building the tools that support them.',
-    'That vision shapes everything we build, from CRM and ERP to payroll and AI-powered automation, and a long-term commitment to helping every client grow with confidence through technology.',
+    'That vision shapes everything we build, from CUSTOMIZED CRM SOFTWARE and CUSTOMIZED ERP SOFTWARE to PAYROLL SYSTEM and AI-powered automation, with a long-term commitment to helping every client grow with confidence through technology.',
   ],
   quote:
     'Technology should make running a business simpler, not harder. Our job is to build solutions that our clients can rely on every single day.',

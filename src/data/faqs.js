@@ -7,7 +7,7 @@
 export const aboutFaqs = [
   {
     q: 'What software solutions do you offer?',
-    a: 'Software Solutions offers business-focused software solutions including CRM, ERP, FlexFlow AI, Kinetix Payroll System, and AI Chatbot solutions. Each is designed to simplify specific business operations and improve overall efficiency.',
+    a: 'Software Solutions offers CUSTOMIZED CRM SOFTWARE, CUSTOMIZED ERP SOFTWARE, CUSTOMIZED SOFTWARE, PAYROLL SYSTEM and AI CHATBOT solutions. Each is designed to simplify business operations and improve efficiency.',
   },
   {
     q: 'How can Software Solutions help my business?',
@@ -38,7 +38,7 @@ export const aboutFaqs = [
 export const contactFaqs = [
   {
     q: 'What software solutions does Software Solutions offer?',
-    a: 'Software Solutions provides a range of smart software solutions including CRM, ERP, AI-powered tools, payroll systems, and business automation solutions designed to simplify and improve everyday operations.',
+    a: 'Software Solutions provides CUSTOMIZED CRM SOFTWARE, CUSTOMIZED ERP SOFTWARE, CUSTOMIZED SOFTWARE, PAYROLL SYSTEM and AI CHATBOT solutions designed to simplify and improve everyday operations.',
   },
   {
     q: 'Can Software Solutions build software for my specific business needs?',
@@ -46,7 +46,7 @@ export const contactFaqs = [
   },
   {
     q: 'What services do you provide?',
-    a: 'We provide CRM software, ERP software, FlexFlow AI for fitness businesses, the Kinetix Payroll System and AI Chatbot solutions, along with the guidance to set them up around your business.',
+    a: 'We provide CUSTOMIZED CRM SOFTWARE, CUSTOMIZED ERP SOFTWARE, CUSTOMIZED SOFTWARE, PAYROLL SYSTEM and AI CHATBOT solutions, with guidance to set them up around your business.',
   },
   {
     q: 'How can I get started with Software Solutions?',

@@ -168,7 +168,7 @@ export function HeroDashboard() {
                 ['CRM', 92, Users],
                 ['ERP', 78, Boxes],
                 ['Payroll', 100, Wallet],
-                ['AI Chatbot', 64, Bot],
+                ['AI CHATBOT', 64, Bot],
               ].map(([n, p, Icon]) => (
                 <li key={n}>
                   <span className="mod-list__icon">
@@ -344,11 +344,11 @@ export function ERPDashboard() {
   )
 }
 
-/* ---------------- FlexFlow AI ---------------- */
+/* ---------------- CUSTOMIZED SOFTWARE ---------------- */
 export function FlexFlowDashboard() {
   const heat = [3, 5, 4, 6, 2, 7, 5, 4, 6, 7, 3, 5, 6, 4, 7, 6, 5, 3, 6, 7, 5, 4, 2, 6, 7, 5, 6, 4]
   return (
-    <WindowChrome title="flexflow.ai / studio" className="app--flex">
+    <WindowChrome title="custom.creatif / workspace" className="app--flex">
       <Sidebar items={[LayoutDashboard, Users, CalendarCheck, CreditCard, Dumbbell]} />
       <div className="app__main">
         <div className="app__top">
@@ -446,7 +446,7 @@ export function FlexFlowPhone() {
   )
 }
 
-/* ---------------- Kinetix Payroll ---------------- */
+/* ---------------- PAYROLL SYSTEM ---------------- */
 export function PayrollDashboard() {
   const rows = [
     ['Nithin R', 'Sales', 'Processed'],
@@ -455,7 +455,7 @@ export function PayrollDashboard() {
     ['Lakshmi P', 'HR', 'Processed'],
   ]
   return (
-    <WindowChrome title="kinetix.payroll / run" className="app--pay">
+    <WindowChrome title="payroll.creatif / run" className="app--pay">
       <Sidebar items={[LayoutDashboard, Users, FingerprintPattern, Wallet, FileText]} active={3} />
       <div className="app__main">
         <div className="app__top">
@@ -533,10 +533,10 @@ export function Payslip() {
   )
 }
 
-/* ---------------- AI Chatbot ---------------- */
+/* ---------------- AI CHATBOT ---------------- */
 export function ChatWindow({ messages }) {
   return (
-    <div className="chat" role="img" aria-label="AI chatbot conversation preview">
+    <div className="chat" role="img" aria-label="AI CHATBOT conversation preview">
       <div className="chat__head" aria-hidden="true">
         <span className="chat__bot">
           <Bot />

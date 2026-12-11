@@ -58,7 +58,7 @@ function FeatureRail() {
           <SectionHeading
             eyebrow="FEATURES"
             title="Everything Payroll Needs, *Built In*"
-            description="From the first punch-in to the final payslip, Kinetix covers every step of your payroll."
+            description="From the first punch-in to the final payslip, the PAYROLL SYSTEM covers every step of your payroll."
           />
           <div className="rail__visual" data-anim="clip" data-clip-dir="up">
             <div className="rail__visual-inner" data-clip-inner>
@@ -106,7 +106,7 @@ function ProcessHighlight() {
       <div className="container z-1">
         <div className="process__head">
           <span className="eyebrow" data-anim="fade-up">
-            WHY KINETIX PAYROLL
+            WHY PAYROLL SYSTEM
           </span>
           <SplitText as="h2" className="h2" text="Simpler Payroll. *Smarter* Employee Management." />
           <SplitText
@@ -153,15 +153,15 @@ function ProcessHighlight() {
 export default function Kinetix() {
   return (
     <Page
-      title="Kinetix Payroll System"
-      description="Kinetix Payroll System simplifies salary processing, attendance, employee management, allowances, deductions and payroll reports for your business."
+      title="PAYROLL SYSTEM"
+      description="The PAYROLL SYSTEM simplifies salary processing, attendance, employee management, allowances, deductions and payroll reports for your business."
       className="page--kinetix"
     >
       <ServiceHero
         eyebrow="SMART PAYROLL MANAGEMENT"
         title={'Simplify Payroll.\n*Empower* Your People.'}
-        description="Kinetix Payroll System makes salary processing, attendance, employee management, and payroll administration simple and efficient — giving your team more control and your employees a better experience."
-        cta="Explore Kinetix Payroll"
+        description="A payroll solution tailored to your workflows makes salary processing, attendance, employee management and payroll administration simple and efficient."
+        cta="Explore PAYROLL SYSTEM"
         layout="split"
         visual={
           <div className="pay-visual">
@@ -175,17 +175,17 @@ export default function Kinetix() {
 
       <StatementIntro
         label="INTRODUCTION"
-        text="Kinetix Payroll simplifies salary processing, attendance, employee management, and payroll tasks, helping businesses save time, reduce errors, and manage their workforce efficiently."
+        text="The PAYROLL SYSTEM simplifies salary processing, attendance, employee management and payroll tasks, helping businesses save time, reduce errors and manage their workforce efficiently."
       />
 
       <FeatureRail />
       <ProcessHighlight />
 
       <CTASection
-        eyebrow="KINETIX PAYROLL"
+        eyebrow="PAYROLL SYSTEM"
         title="Make Every Payday *Effortless*"
-        description="See how Kinetix Payroll can save your team time and reduce payroll errors."
-        button="Explore Kinetix Payroll"
+        description="See how the PAYROLL SYSTEM can save your team time and reduce payroll errors."
+        button="Explore PAYROLL SYSTEM"
       />
     </Page>
   )

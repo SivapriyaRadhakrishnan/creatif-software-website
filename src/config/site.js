@@ -3,8 +3,8 @@
 export const SITE = {
   brand: 'Creatif Digital Solutions',
   footerName: 'Software Solutions',
-  logo: '/images/creatif_logo.webp',
-  email: 'creatifdigitalsolution@gmail.com',
+  logo: '/images/creatif_logo.png',
+  email: 'creatifsoftwaresolutions@gmail.com',
   phoneDisplay: '+9072272293',
   // Supplied number has no country code. Dialled locally until confirmed,
   // e.g. change to 'tel:+919072272293' once the full number is verified.

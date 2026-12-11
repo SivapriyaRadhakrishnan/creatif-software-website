@@ -107,15 +107,15 @@ function ModuleHub() {
 export default function ERP() {
   return (
     <Page
-      title="ERP Software"
-      description="Creatif ERP brings sales, billing, inventory, customers and staff management together, giving you complete control of your business operations from one connected system."
+      title="CUSTOMIZED ERP SOFTWARE"
+      description="CUSTOMIZED ERP SOFTWARE brings sales, billing, inventory, customers and staff management together, giving you complete control of your business operations from one connected system."
       className="page--erp"
     >
       <ServiceHero
         eyebrow="SMART BUSINESS MANAGEMENT"
         title={'Manage Smarter.\n*Grow* Faster.'}
         description="A powerful ERP solution that brings sales, billing, inventory, customers, and staff management together — giving you complete control of your business operations from one connected system."
-        cta="Explore ERP Solutions"
+        cta="Explore CUSTOMIZED ERP SOFTWARE"
         theme="dark"
         layout="center"
         chips={modules.map(({ icon, title }) => ({ icon, label: title }))}
@@ -132,7 +132,7 @@ export default function ERP() {
       <section className="section section--soft erp-why">
         <div className="container">
           <SectionHeading
-            eyebrow="WHY ERP"
+            eyebrow="WHY CUSTOMIZED ERP SOFTWARE"
             title="Complete Control of Your *Business* Operations"
             description="When every part of your business runs on one system, you spend less time reconciling data and more time growing."
           />
@@ -152,10 +152,10 @@ export default function ERP() {
       </section>
 
       <CTASection
-        eyebrow="ERP SOFTWARE"
+        eyebrow="CUSTOMIZED ERP SOFTWARE"
         title="Bring Your Whole Business Into *One* System"
-        description="Talk to our team about how Creatif ERP can connect your sales, billing, inventory and staff."
-        button="Explore ERP Solutions"
+        description="Talk to our team about how CUSTOMIZED ERP SOFTWARE can connect your sales, billing, inventory and staff."
+        button="Explore CUSTOMIZED ERP SOFTWARE"
       />
     </Page>
   )

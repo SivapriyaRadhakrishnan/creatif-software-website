@@ -10,13 +10,34 @@
 }
 
 .logo img {
+  position: absolute;
+  top: calc(var(--logo-height) * var(--logo-top, -1.26));
+  left: calc(var(--logo-height) * var(--logo-left, -0.4));
+  display: block;
   width: auto;
+  height: calc(var(--logo-height) * var(--logo-scale, 3.5));
+  max-width: none;
+  object-fit: contain;
 }
 
-.logo--plate {
-  background: #fff;
-  padding: 10px 16px;
-  border-radius: 14px;
+.logo__crop {
+  position: relative;
+  display: block;
+  width: calc(var(--logo-height) * 2.696);
+  height: var(--logo-height);
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+
+.logo--footer {
+  position: relative;
+  --logo-scale: 3.4;
+  --logo-top: -1.21;
+  --logo-left: -0.38;
+}
+
+.logo--footer .logo__crop {
+  overflow: visible;
 }
 
 /* ---------- Navbar ---------- */
@@ -779,13 +800,25 @@
 
 .footer__glow {
   position: absolute;
-  top: -40%;
-  left: 50%;
-  width: 900px;
-  height: 600px;
-  translate: -50% 0;
-  background: radial-gradient(closest-side, rgba(237, 27, 47, 0.22), transparent);
+  top: -10%;
+  left: 0;
+  width: min(1000px, 100vw);
+  height: 700px;
+  background: radial-gradient(
+    ellipse at 18% 36%,
+    rgba(210, 8, 34, 0.86) 0%,
+    rgba(154, 0, 24, 0.66) 28%,
+    rgba(82, 0, 13, 0.34) 54%,
+    transparent 78%
+  );
   pointer-events: none;
+}
+
+@media (max-width: 719px) {
+  .footer__glow {
+    top: -4%;
+    height: 520px;
+  }
 }
 
 .footer__top {
@@ -1419,6 +1452,13 @@
 .testi {
   max-width: 920px;
   margin-inline: auto;
+}
+
+.testi--wewidget,
+.testi--wewidget [data-review-widget] {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
 }
 
 .testi__stage {

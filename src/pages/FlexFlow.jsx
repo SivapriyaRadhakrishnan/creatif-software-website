@@ -95,21 +95,21 @@ const bento = [
 export default function FlexFlow() {
   return (
     <Page
-      title="FlexFlow AI"
-      description="FlexFlow AI is an AI-powered fitness management platform to manage memberships, attendance, billing, packages and business performance in one place."
+      title="CUSTOMIZED SOFTWARE"
+      description="CUSTOMIZED SOFTWARE is tailored to your business workflows, helping automate processes, connect systems and support your goals."
       className="page--flexflow"
     >
       <ServiceHero
-        eyebrow="FLEXFLOW AI"
-        title={'Smarter Fitness Management.\nBetter Business *Growth.*'}
-        description="Manage memberships, attendance, billing, packages, and business performance with an AI-powered platform designed to simplify your entire fitness business workflow."
-        cta="Grow Smarter with FlexFlow"
+        eyebrow="CUSTOMIZED SOFTWARE"
+        title={'Software Designed Around\n*Your Business.*'}
+        description="Streamline operations with software tailored to your workflows, goals and existing systems. Bring the tools your team needs into one connected solution."
+        cta="Discuss Your Requirements"
         theme="warm"
         layout="split-reverse"
         chips={[
-          { icon: Dumbbell, label: 'Gyms & studios' },
-          { icon: Clock, label: 'Attendance' },
-          { icon: BellRing, label: 'Renewals' },
+          { icon: Dumbbell, label: 'Business workflows' },
+          { icon: Clock, label: 'Connected systems' },
+          { icon: BellRing, label: 'Scalable solutions' },
         ]}
         visual={
           <div className="ff-visual">
@@ -123,14 +123,14 @@ export default function FlexFlow() {
 
       <StatementIntro
         label="INTRODUCTION"
-        text="FlexFlow AI brings your complete fitness business into one connected platform, making it easier to manage members, track attendance, handle billing, analyze performance, and plan for growth."
+        text="CUSTOMIZED SOFTWARE brings the tools and processes your business relies on into a solution built around your workflows, making daily work easier to manage and support as you grow."
       />
 
       <section className="section ff-bento-section">
         <div className="container">
           <SectionHeading
             eyebrow="FEATURES"
-            title="Your Entire Fitness Business, *One* Platform"
+            title="Your Business Tools, *Connected*"
           />
           <div className="ff-bento" data-stagger="0.1">
             {bento.map(({ icon: Icon, title, text, size, visual }) => (
@@ -153,17 +153,17 @@ export default function FlexFlow() {
         <div className="container split z-1">
           <div>
             <SectionHeading
-              eyebrow="WHY FLEXFLOW AI"
-              title="Spend Less Time Managing. More Time *Growing.*"
-              description="Running a fitness business means juggling members, schedules and payments. FlexFlow AI handles the routine so you can focus on your members."
+              eyebrow="WHY CUSTOMIZED SOFTWARE"
+              title="Spend Less Time on Routine Work. More Time *Growing.*"
+              description="When software fits your processes, teams can spend less time juggling disconnected tools and more time focused on customers and growth."
             />
             <CheckList
               className="checklist--dark"
               items={[
-                'Every member, plan and payment in one place',
-                'Clear attendance and membership statistics',
-                'Simplified billing and package renewals',
-                'AI-powered insights to plan for growth',
+                'Tools shaped around your workflows',
+                'Connected systems and information',
+                'Routine processes streamlined',
+                'A flexible foundation for growth',
               ]}
             />
           </div>
@@ -172,21 +172,21 @@ export default function FlexFlow() {
               <Rocket aria-hidden="true" />
               <span>
                 <small>Built for</small>
-                <strong>Gyms, studios &amp; fitness centres</strong>
+                <strong>Your business and its workflows</strong>
               </span>
             </div>
             <div className="ff-stat">
               <Sparkles aria-hidden="true" />
               <span>
                 <small>Powered by</small>
-                <strong>AI-driven business insights</strong>
+                <strong>Connected business systems</strong>
               </span>
             </div>
             <div className="ff-stat">
               <CalendarCheck aria-hidden="true" />
               <span>
                 <small>Simplifies</small>
-                <strong>Members, attendance &amp; billing</strong>
+                <strong>Processes, teams &amp; operations</strong>
               </span>
             </div>
           </div>
@@ -194,10 +194,10 @@ export default function FlexFlow() {
       </section>
 
       <CTASection
-        eyebrow="FLEXFLOW AI"
-        title="Ready to Grow Your Fitness *Business?*"
-        description="Discover how FlexFlow AI can simplify memberships, attendance and billing for your gym or studio."
-        button="Grow Smarter with FlexFlow"
+        eyebrow="CUSTOMIZED SOFTWARE"
+        title="Ready for Software That Fits Your *Business?*"
+        description="Tell us about your workflows and goals. We’ll help shape a software solution around your business."
+        button="Discuss Your Requirements"
       />
     </Page>
   )

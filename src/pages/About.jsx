@@ -56,12 +56,12 @@ const impact = [
 
 function HeroMosaic() {
   const tiles = [
-    { icon: S.crm, label: 'CRM' },
-    { icon: S.erp, label: 'ERP' },
-    { icon: S['flexflow-ai'], label: 'FlexFlow AI' },
+    { icon: S.crm, label: 'CUSTOMIZED CRM SOFTWARE' },
+    { icon: S.erp, label: 'CUSTOMIZED ERP SOFTWARE' },
+    { icon: S['flexflow-ai'], label: 'CUSTOMIZED SOFTWARE' },
     { icon: null },
-    { icon: S['kinetix-payroll'], label: 'Kinetix Payroll' },
-    { icon: S['ai-chatbot'], label: 'AI Chatbot' },
+    { icon: S['kinetix-payroll'], label: 'PAYROLL SYSTEM' },
+    { icon: S['ai-chatbot'], label: 'AI CHATBOT' },
     { icon: F.insights, label: 'Insights' },
     { icon: F.integration, label: 'Integrations' },
   ]
@@ -189,7 +189,7 @@ export default function About() {
               text="We combine practical technology with a simple user experience, helping businesses reduce complexity, improve efficiency, and stay connected across their daily operations."
             />
             <ul className="intro__products" data-stagger="0.06">
-              {['CRM', 'ERP', 'FlexFlow AI', 'Kinetix Payroll', 'AI Chatbot'].map((p) => (
+              {['CUSTOMIZED CRM SOFTWARE', 'CUSTOMIZED ERP SOFTWARE', 'CUSTOMIZED SOFTWARE', 'PAYROLL SYSTEM', 'AI CHATBOT'].map((p) => (
                 <li className="chip" key={p}>
                   {p}
                 </li>
